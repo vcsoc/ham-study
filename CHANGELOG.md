@@ -1,5 +1,11 @@
 # Amateur Radio Field Manual
 
+## 1.6
+
+- Add topic 20 on antenna diameter, Q and bandwidth with interactive SWR and tuning comparisons.
+- Embed 25 diagrams and 37 reference images from the shared lessons with captions and an offline enlargement viewer.
+- Reconstruct the masked Q-code and loading-coil references from the discussion.
+
 ## 1.5
 
 - Add Use Case A and Use Case B to each topic, with 38 everyday scenarios explaining why each concept matters.
