@@ -1,5 +1,10 @@
 # Amateur Radio Field Manual
 
+## 1.7
+
+- Show one bookmarkable topic page at a time, with previous and next links and browser history support.
+- Add topic 21 with four offline slides explaining dipole direction, harmonics and multiband traps.
+
 ## 1.6
 
 - Add topic 20 on antenna diameter, Q and bandwidth with interactive SWR and tuning comparisons.
