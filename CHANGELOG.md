@@ -1,5 +1,9 @@
 # Amateur Radio Field Manual
 
+## 1.8
+
+- Add topic 22 on the inverse-square law and RF exposure, with a distance slider, practice scenarios and Health Canada references.
+
 ## 1.7
 
 - Show one bookmarkable topic page at a time, with previous and next links and browser history support.
